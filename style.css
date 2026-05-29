@@ -18,6 +18,9 @@
   box-sizing: border-box;
 }
 
+main {
+  padding-bottom: 2rem;
+}
 body {
   background-color: var(--color-bg);
   color: var(--color-text-dark);
